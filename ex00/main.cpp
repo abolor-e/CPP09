@@ -13,5 +13,6 @@ int main(int ac, char **av)
     {
         return (1);
     }
+    delete a;
     return (0);
 }

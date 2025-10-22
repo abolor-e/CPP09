@@ -1,5 +1,30 @@
 #include "PmergeMe.hpp"
 
+PmergeMe::PmergeMe()
+{
+
+}
+
+PmergeMe::~PmergeMe()
+{
+
+}
+
+PmergeMe::PmergeMe(PmergeMe const& o) : lIntToken(o.lIntToken), dIntToken(o.dIntToken)
+{
+
+}
+
+PmergeMe& PmergeMe::operator=(PmergeMe const& o)
+{
+    if (this != &o)
+    {
+        lIntToken = o.lIntToken;
+        dIntToken = o.dIntToken;
+    }
+    return *this;
+}
+
 std::list<str> PmergeMe::split(str const& s, char delimiter)
 {
     std::list<str> tokens;

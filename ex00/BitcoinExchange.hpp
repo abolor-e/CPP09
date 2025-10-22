@@ -6,7 +6,6 @@
 #include <fstream>
 #include <map>
 #include <cstdlib>
-#include <vector>
 #include <cctype>
 #include <sstream>
 

@@ -21,6 +21,10 @@ class PmergeMe
         std::list<int> lIntToken;
         std::deque<int> dIntToken;
     public:
+        PmergeMe();
+        ~PmergeMe();
+        PmergeMe(PmergeMe const& o);
+        PmergeMe& operator=(PmergeMe const& o);
         std::list<str> split(str const& s, char delimiter);
         int hybridSorter(str const& s);
         int parseTokens(std::list<str> &p);
